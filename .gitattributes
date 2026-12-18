@@ -1,0 +1,5 @@
+* text=auto
+*.ttf binary
+*.png binary
+external/** linguist-vendored
+src/resources/avatar_data.hpp linguist-generated
